@@ -1,5 +1,6 @@
 {
   "expo": {
+    "scheme": "native-app",
     "name": "native-app",
     "slug": "native-app",
     "version": "1.0.0",
@@ -25,5 +26,5 @@
     "web": {
       "favicon": "./assets/favicon.png"
     }
-  }
+  }         
 }
